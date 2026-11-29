@@ -41,7 +41,14 @@
         "rollback"
       ],
       "groupName": "all dependencies",
+      "recreateWhen": "always",
       "semanticCommitType": "fix"
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchDepNames": ["skuba"],
+
+      "recreateWhen": "always"
     },
     {
       "matchManagers": ["buildkite"],
