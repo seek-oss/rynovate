@@ -31,6 +31,7 @@
       "digest": {
         "commitMessageExtra": "",
         "groupName": "gomod digests",
+        "recreateWhen": "always",
         "schedule": "after 3:00 am and before 6:00 am on the first day of the month"
       },
       "semanticCommitType": "fix"
@@ -71,6 +72,7 @@
       "commitMessageExtra": "",
       "groupName": "npm definitely typed",
       "prPriority": 99,
+      "recreateWhen": "always",
       "schedule": "before 3:00 am every 2 weeks on Tuesday"
     },
     {
@@ -136,6 +138,7 @@
 
       "commitMessageExtra": "",
       "groupName": "npm dev dependencies",
+      "recreateWhen": "always",
       "schedule": "after 3:00 am and before 6:00 am every 2 weeks on Tuesday"
     },
     {
@@ -152,6 +155,7 @@
       "additionalBranchPrefix": "",
       "commitMessageExtra": "",
       "groupName": "buildkite plugins",
+      "recreateWhen": "always",
       "schedule": "after 3:00 am and before 6:00 am every 2 weeks on Wednesday"
     },
     {
@@ -162,6 +166,7 @@
         "commitMessageTopic": "{{groupName}}"
       },
       "groupName": "docker images",
+      "recreateWhen": "always",
       "schedule": "after 3:00 am and before 6:00 am every 2 weeks on Wednesday"
     },
     {
@@ -236,6 +241,7 @@
 
       "commitMessageExtra": "",
       "groupName": "aws-sdk",
+      "recreateWhen": "always",
       "schedule": "after 3:00 am and before 6:00 am on the first day of the month",
       "updateNotScheduled": true
     },
@@ -244,7 +250,8 @@
       "matchDepNames": ["apollo-server-plugin-base", "apollo-server-types"],
       "matchUpdateTypes": ["major", "minor", "patch"],
 
-      "groupName": "apollo-server monorepo"
+      "groupName": "apollo-server monorepo",
+      "recreateWhen": "always"
     },
     {
       "matchDepNames": ["pnpm"],
@@ -310,7 +317,8 @@
     },
     {
       "matchDepNames": ["/^@vocab//"],
-      "groupName": "vocab monorepo"
+      "groupName": "vocab monorepo",
+      "recreateWhen": "always"
     },
     {
       "matchUpdateTypes": ["lockFileMaintenance"],
