@@ -113,6 +113,14 @@
       "matchDepNames": ["datadog-lambda-js"],
       "groupName": "datadog-lambda-js",
       "separateMajorMinor": false
+    },
+    {
+      "description": "skuba checks PR state in CI, so raise the PR as soon as the branch is up",
+      "matchManagers": ["npm"],
+      "matchDepNames": ["skuba"],
+
+      "prCreation": "immediate",
+      "prConcurrentLimit": 0
     }
   ],
   "customManagers": [
