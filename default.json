@@ -365,6 +365,5 @@
   "schedule": "after 3:00 am and before 6:00 am on Monday and Friday",
   "prCreation": "not-pending",
   "minimumReleaseAge": "3 days",
-  "internalChecksFilter": "strict",
-  "updateNotScheduled": false
+  "internalChecksFilter": "strict"
 }
